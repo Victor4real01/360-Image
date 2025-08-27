@@ -1,0 +1,17 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #ddd;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+.container img {
+    justify-content: center;
+    display: block;
+}
